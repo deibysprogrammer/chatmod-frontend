@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Road+Rage&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Roboto;
+  color: var(--white-color);
+}
+
+:root {
+  --white-color: #ffffff;
+  --black-color: #000000;
+  --primary-color: #00f8ff;
+  --secondary-color: #00acfa;
+  --background-color: #00314f;
+  --background-color-chat: #00699e;
+}
+
+body {
+  background-color: var(--background-color);
+}
+
+a {
+  color: var(--white-color);
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+input,
+button {
+  outline: none;
+  border: none;
+  background-color: transparent;
+}
+
+.disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}

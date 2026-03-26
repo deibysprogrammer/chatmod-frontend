@@ -1,0 +1,67 @@
+<template>
+  <div id="register">
+    <div class="register-form">
+      <div class="register-form-container">
+        <div class="register-form-content">
+          <div class="register-form-content-title">
+            <h2 class="register-form-content-welcome">Bienvnid@</h2>
+            <h1>Registrarse</h1>
+          </div>
+          <form class="register-form-content-form" submit.delegate="register()">
+            <div class="register-form-content-form-inputs">
+              <div class="register-form-content-form-name">
+                <custom-input
+                  custom-id="firstname"
+                  title="Nombre"
+                  placeholder="Nombre"
+                  input-value.bind="user.firstname & validate"
+                ></custom-input>
+                <custom-input
+                  custom-id="lastname"
+                  title="Apellido"
+                  placeholder="Apellido"
+                  input-value.bind="user.lastname & validate"
+                ></custom-input>
+              </div>
+              <custom-input
+                custom-id="username"
+                title="Nombre de usuario"
+                placeholder="Nombre de usuario"
+                input-value.bind="user.username & validate"
+              ></custom-input>
+              <custom-input
+                custom-id="email"
+                title="Correo"
+                placeholder="Correo"
+                input-value.bind="user.email & validate"
+              ></custom-input>
+              <custom-input-password
+                custom-id="password"
+                title="Contraseña"
+                placeholder="Contraseña"
+                input-value.bind="user.password & validate"
+              ></custom-input-password>
+            </div>
+            <button
+              class="register-form-content-button ${isSubmitting ? 'disabled' : ''}"
+              type="submit"
+              disabled.bind="isSubmitting"
+            >
+              <span show.bind="!isSubmitting">Registrarse</span>
+              <div show.bind="isSubmitting" class="spinner"></div>
+            </button>
+          </form>
+          <p class="register-form-content-text">
+            ¿Ya tienes una cuenta?
+            <a class="register-form-content-link" route-href="login"
+              >¡INICIA SESIÓN!</a
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="register-logo">
+      <a class="logo" route-href="home">ChatMod</a>
+    </div>
+  </div>
+</template>

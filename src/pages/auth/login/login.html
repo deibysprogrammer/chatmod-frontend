@@ -1,0 +1,50 @@
+<template>
+  <div id="login">
+    <div class="login-logo">
+      <a class="logo" route-href="home">ChatMod</a>
+    </div>
+    <div class="login-form">
+      <div class="login-form-container">
+        <div class="login-form-content">
+          <div class="login-form-content-title">
+            <h2 class="login-form-content-welcome">Bienvenid@</h2>
+            <h1>Iniciar sesión</h1>
+          </div>
+          <form class="login-form-content-form" submit.delegate="login()">
+            <div class="login-form-content-form-inputs">
+              <custom-input
+                custom-id="usernameOrEmail"
+                title="Usuario o correo electrónico"
+                placeholder="Escribe tu usuario o correo electrónico"
+                input-value.bind="user.usernameOrEmail & validate"
+              ></custom-input>
+              <custom-input-password
+                custom-id="password"
+                title="Contraseña"
+                placeholder="********"
+                input-value.bind="user.password & validate"
+              ></custom-input-password>
+              <div class="login-form-forgot-password">
+                <a route-href="forgot-password">¿Olvidate tu contraseña?</a>
+              </div>
+            </div>
+            <button
+              class="login-form-content-button ${isSubmitting ? 'disabled' : ''}"
+              type="submit"
+              disabled.bind="isSubmitting"
+            >
+              <span show.bind="!isSubmitting">INICIAR SESIÓN</span>
+              <div show.bind="isSubmitting" class="spinner"></div>
+            </button>
+          </form>
+          <p class="login-form-content-text">
+            ¿No tienes cuenta?
+            <a class="login-form-content-link" route-href="register"
+              >¡REGISTRATE!</a
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>

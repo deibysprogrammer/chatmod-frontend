@@ -1,0 +1,144 @@
+#login {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100dvh;
+  width: 100dvw;
+
+  .login-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+
+    .logo {
+      font-family: 'Road Rage', sans-serif;
+      font-size: 64px;
+      font-weight: 400;
+      color: var(--primary-color);
+    }
+  }
+
+  .login-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+
+    .login-form-container {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 40px;
+      height: 450px;
+      width: 450px;
+      border: 1px solid var(--primary-color);
+      border-radius: 20px;
+
+      .login-form-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        height: 100%;
+        width: 100%;
+
+        .login-form-content-title {
+          display: flex;
+          flex-direction: column;
+          align-items: start;
+          width: 100%;
+          margin-bottom: 30px;
+
+          .login-form-content-welcome {
+            align-self: start;
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary-color);
+          }
+
+          h1 {
+            align-self: start;
+            font-weight: 400;
+            font-size: 32px;
+            color: var(--white-color);
+          }
+        }
+
+        .login-form-content-form {
+          display: flex;
+          flex-direction: column;
+          width: 100%;
+          height: 100%;
+
+          .login-form-content-form-inputs {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+
+            #custom-input,
+            #custom-input-password {
+              margin-bottom: 5px;
+            }
+
+            .login-form-forgot-password {
+              display: flex;
+              justify-content: flex-end;
+              width: 100%;
+
+              a {
+                color: var(--primary-color);
+                text-decoration: none;
+                font-size: 14px;
+                font-weight: 400;
+              }
+              a:hover {
+                text-decoration: underline;
+              }
+            }
+          }
+
+          .login-form-content-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            margin-bottom: 10px;
+            min-height: 40px;
+            border-radius: 10px;
+            background-color: var(--secondary-color);
+            color: var(--black-color);
+            font-weight: 600;
+
+            .spinner {
+              width: 20px;
+              height: 20px;
+              border: 3px solid rgba(255, 255, 255, 0.3);
+              border-radius: 50%;
+              border-top-color: #ffffff;
+              animation: spin 1s ease-in-out infinite;
+            }
+          }
+        }
+
+        .login-form-content-text {
+          font-size: 14px;
+          color: var(--white-color);
+        }
+        .login-form-content-link {
+          font-weight: 400;
+          color: var(--primary-color);
+          text-decoration: none;
+        }
+        .login-form-content-link:hover {
+          text-decoration: underline;
+        }
+      }
+    }
+  }
+}

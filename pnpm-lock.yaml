@@ -14,6 +14,9 @@ importers:
       aurelia-bootstrapper:
         specifier: ^2.4.1
         version: 2.4.1
+      aurelia-validation:
+        specifier: ^2.0.0
+        version: 2.0.0
     devDependencies:
       '@types/jest':
         specifier: ^29.5.14
@@ -1308,6 +1311,9 @@ packages:
 
   aurelia-testing@1.1.0:
     resolution: {integrity: sha512-U/ncuoU0gxjhY7Awfv+dBbw/yDVNX9gQK4nKmqL5xau5vdeYb3pFj4f/Fp8k3rzhHS8A45NmrabKPiRKF7RQHw==}
+
+  aurelia-validation@2.0.0:
+    resolution: {integrity: sha512-acPlbhLX2Hdq5EyE5ze/mOy8jSn+NwzcIWiYgEbxTF1HDZ7Dv5ZMXJhjJ4xGMTicy7rOaF4XIyL0bXHzrKDD3A==}
 
   aurelia-webpack-plugin@5.0.6:
     resolution: {integrity: sha512-nTT6cLIY7KbElG2vBE3+oHLNaGgJsC+Dxz781+Zj+HInQyXknXbyo+3BGHl5I+mN6QcPYb7+BGB2cMl3xo9FLQ==}
@@ -6529,6 +6535,15 @@ snapshots:
       aurelia-framework: 1.4.1
       aurelia-logging: 1.5.2
       aurelia-pal: 1.8.2
+      aurelia-templating: 1.11.1
+
+  aurelia-validation@2.0.0:
+    dependencies:
+      aurelia-binding: 2.5.4
+      aurelia-dependency-injection: 1.6.1
+      aurelia-logging: 1.5.2
+      aurelia-pal: 1.8.2
+      aurelia-task-queue: 1.3.3
       aurelia-templating: 1.11.1
 
   aurelia-webpack-plugin@5.0.6(aurelia-dependency-injection@1.6.1)(aurelia-path@1.1.8)(aurelia-templating@1.11.1)(webpack@5.105.4):

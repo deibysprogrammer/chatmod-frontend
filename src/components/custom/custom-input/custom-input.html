@@ -1,0 +1,16 @@
+<template>
+  <div id="custom-input">
+    <label for="${elementId}">${title}</label>
+    <input
+      id="${elementId}"
+      type="text"
+      class="custom-input"
+      value.bind="inputValue"
+      placeholder.bind="placeholder"
+      autocomplete="off"
+    />
+    <p class="custom-input-error-message" show.bind="errorMessage">
+      ${errorMessage}
+    </p>
+  </div>
+</template>
